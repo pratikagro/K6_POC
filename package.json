@@ -1,0 +1,18 @@
+{
+  "name": "k6-performance-testing",
+  "version": "1.0.0",
+  "description": "A project for performance testing using K6",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "k6 run src/tests/api.test.js",
+    "load": "k6 run src/tests/load.test.js",
+    "smoke": "k6 run src/tests/smoke.test.js",
+    "setup": "node src/scripts/setup.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "k6": "^0.34.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
